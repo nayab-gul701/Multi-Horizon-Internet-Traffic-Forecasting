@@ -1,0 +1,21 @@
+{
+  "dataset": "CESNET-TimeSeries26 (institutions, agg_1_hour)",
+  "time_source": "times table (c:\\Users\\Izzaz Khattak\\OneDrive\\\u30c9\u30ad\u30e5\u30e1\u30f3\u30c8\\Multi_Horizon_Internet_Traffic_Forecasting\\dataset\\institutions\\times\\times_1_hour.csv)",
+  "selected_institution": "Institution 0",
+  "suggested_by_ranking": "Institution 0",
+  "timeline_start_utc": "2023-10-09T00:00:00+00:00",
+  "timeline_end_utc": "2026-06-30T21:00:00+00:00",
+  "timeline_hours": 23902,
+  "observed_hours": 23450,
+  "missing_hours": 452,
+  "missing_percent": 1.891,
+  "gap_blocks": 11,
+  "longest_gap_hours": 380,
+  "outliers_flagged": 15,
+  "calendar_files_available": true,
+  "outages_file_available": true,
+  "n_bytes_mean": 69125286937.245,
+  "n_bytes_median": 63348758322.0,
+  "n_bytes_max": 426906565489.0,
+  "constant_feature_columns": []
+}

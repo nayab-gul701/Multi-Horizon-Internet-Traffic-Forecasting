@@ -1,0 +1,4 @@
+split,n_valid,n_peak,peak_share_pct
+train,16723,837,5.01
+validation,3560,330,9.27
+test,3142,610,19.41

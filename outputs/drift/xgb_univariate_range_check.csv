@@ -1,0 +1,13 @@
+split,h,roll168_above_cap,n,SMAPE,bias
+validation,1,False,3256,14.24,0.94
+validation,1,True,304,11.3,-0.57
+validation,6,False,3256,21.72,4.14
+validation,6,True,304,22.34,-7.88
+validation,24,False,3259,20.61,1.23
+validation,24,True,301,18.34,-4.47
+test,1,False,1680,17.44,1.98
+test,1,True,1124,29.58,3.78
+test,6,False,1678,23.76,5.88
+test,6,True,1119,35.9,-8.15
+test,24,False,1660,21.99,0.9
+test,24,True,1101,35.47,-4.29

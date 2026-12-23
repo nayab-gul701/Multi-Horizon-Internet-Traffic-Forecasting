@@ -1,0 +1,38 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+Dataset/
+data/raw/
+*.tar
+*.tar.gz
+*.zip
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# Python environments
+.venv/
+venv/
+
+# Raw dataset
+Dataset/
+data/raw/
+*.tar
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Notebook temporary files
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# OS files
+.DS_Store
+Thumbs.db

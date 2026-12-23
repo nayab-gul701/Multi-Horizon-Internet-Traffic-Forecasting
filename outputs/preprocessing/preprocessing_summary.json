@@ -1,0 +1,18 @@
+{
+  "institution": "Institution 0",
+  "total_hours": 23902,
+  "missing_hours": 452,
+  "short_gap_hours_imputed": 22,
+  "boundary_hours": 22,
+  "artifact_hours": 5,
+  "clean_hours_replaced": 25,
+  "valid_targets": 23425,
+  "segments": 3,
+  "split_hours": {
+    "train": 16731,
+    "validation": 3585,
+    "test": 3586
+  },
+  "target_column": "n_bytes_model",
+  "log_transform": "log10"
+}

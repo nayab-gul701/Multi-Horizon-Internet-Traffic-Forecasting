@@ -1,0 +1,7 @@
+split,h,n,n_peak,cov_fixed,cov_adaptive,peak_cov_fixed,peak_cov_adaptive,med_ratio_fixed,med_ratio_adaptive
+validation,1,2840,317,94.8,93.9,91.5,90.9,1.34,1.36
+test,1,2804,530,86.1,88.8,52.6,71.9,1.36,1.59
+validation,6,2840,317,94.0,92.6,89.0,84.9,1.5,1.46
+test,6,2797,528,86.3,91.2,52.8,75.6,1.52,1.85
+validation,24,2840,317,94.3,93.4,87.4,82.3,1.48,1.5
+test,24,2761,517,86.1,89.7,49.5,69.6,1.49,1.72

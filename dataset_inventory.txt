@@ -1,0 +1,113 @@
+Dataset root: C:\Users\Izzaz Khattak\OneDrive\ドキュメント\Multi_Horizon_Internet_Traffic_Forecasting\Dataset | exists = True
+
+=== FOLDERS ===
+. | 1 files | 4562.1 MB | {'.tar': 1}
+institutions | 1 files | 0.0 MB | {'.csv': 1}
+institutions\agg_10_minutes | 286 files | 3843.1 MB | {'.csv': 285, '.lnk': 1}
+institutions\agg_1_day | 285 files | 30.8 MB | {'.csv': 285}
+institutions\agg_1_hour | 285 files | 681.3 MB | {'.csv': 285}
+institutions\institutions | 1 files | 0.0 MB | {'.csv': 1}
+institutions\institutions\agg_10_minutes | 36 files | 520.7 MB | {'.csv': 36}
+institutions\institutions\agg_1_day | 285 files | 30.8 MB | {'.csv': 285}
+institutions\institutions\agg_1_hour | 285 files | 681.3 MB | {'.csv': 285}
+institutions\institutions\times | 3 files | 5.3 MB | {'.csv': 3}
+institutions\times | 3 files | 5.3 MB | {'.csv': 3}
+
+=== SMALL FILES (under 5 MB) ===
+
+--- institutions\agg_10_minutes\institutions - Shortcut.lnk (1.7 KB)
+
+--- institutions\identifiers.csv (1.0 KB)
+columns: ['id_institution']
+ id_institution
+              0
+              1
+              2
+              3
+              4
+
+--- institutions\institutions\identifiers.csv (1.0 KB)
+columns: ['id_institution']
+ id_institution
+              0
+              1
+              2
+              3
+              4
+
+--- institutions\institutions\times\times_10_minutes.csv (4529.9 KB)
+columns: ['id_time', 'time']
+ id_time                      time
+       0 2023-10-09 02:03:49+02:00
+       1 2023-10-09 02:13:49+02:00
+       2 2023-10-09 02:23:49+02:00
+       3 2023-10-09 02:33:49+02:00
+       4 2023-10-09 02:43:49+02:00
+
+--- institutions\institutions\times\times_1_day.csv (29.8 KB)
+columns: ['id_time', 'time']
+ id_time                      time
+       0 2023-10-09 00:00:00+00:00
+       1 2023-10-10 00:00:00+00:00
+       2 2023-10-11 00:00:00+00:00
+       3 2023-10-12 00:00:00+00:00
+       4 2023-10-13 00:00:00+00:00
+
+--- institutions\institutions\times\times_1_hour.csv (753.8 KB)
+columns: ['id_time', 'time']
+ id_time                      time
+       0 2023-10-09 00:00:00+00:00
+       1 2023-10-09 01:00:00+00:00
+       2 2023-10-09 02:00:00+00:00
+       3 2023-10-09 03:00:00+00:00
+       4 2023-10-09 04:00:00+00:00
+
+--- institutions\times\times_10_minutes.csv (4529.9 KB)
+columns: ['id_time', 'time']
+ id_time                      time
+       0 2023-10-09 02:03:49+02:00
+       1 2023-10-09 02:13:49+02:00
+       2 2023-10-09 02:23:49+02:00
+       3 2023-10-09 02:33:49+02:00
+       4 2023-10-09 02:43:49+02:00
+
+--- institutions\times\times_1_day.csv (29.8 KB)
+columns: ['id_time', 'time']
+ id_time                      time
+       0 2023-10-09 00:00:00+00:00
+       1 2023-10-10 00:00:00+00:00
+       2 2023-10-11 00:00:00+00:00
+       3 2023-10-12 00:00:00+00:00
+       4 2023-10-13 00:00:00+00:00
+
+--- institutions\times\times_1_hour.csv (753.8 KB)
+columns: ['id_time', 'time']
+ id_time                      time
+       0 2023-10-09 00:00:00+00:00
+       1 2023-10-09 01:00:00+00:00
+       2 2023-10-09 02:00:00+00:00
+       3 2023-10-09 03:00:00+00:00
+       4 2023-10-09 04:00:00+00:00
+
+=== INSTITUTION FILE 49 ===
+dataset\institutions\agg_1_hour\49.csv | shape = (23451, 19)
+id_time                    int64
+n_flows                    int64
+n_packets                  int64
+n_bytes                    int64
+sum_n_dest_asn             int64
+average_n_dest_asn       float64
+std_n_dest_asn           float64
+sum_n_dest_ports           int64
+average_n_dest_ports     float64
+std_n_dest_ports         float64
+sum_n_dest_ip              int64
+average_n_dest_ip        float64
+std_n_dest_ip            float64
+tcp_udp_ratio_packets    float64
+tcp_udp_ratio_bytes      float64
+dir_ratio_packets        float64
+dir_ratio_bytes          float64
+avg_duration             float64
+avg_ttl                  float64
+dtype: object

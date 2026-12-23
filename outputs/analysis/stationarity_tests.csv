@@ -1,0 +1,6 @@
+series,n,ADF stat,ADF p,KPSS stat,KPSS p (capped 0.01-0.1),ADF says,KPSS says
+level (log10),16731,-7.71,0.0,1.424,0.01,stationary,non-stationary
+diff 1,16730,-26.21,0.0,0.02,0.1,stationary,stationary
+seasonal diff 24,16707,-18.38,0.0,0.006,0.1,stationary,stationary
+seasonal 24 + diff 1,16706,-27.93,0.0,0.013,0.1,stationary,stationary
+seasonal diff 168,16563,-10.09,0.0,0.033,0.1,stationary,stationary

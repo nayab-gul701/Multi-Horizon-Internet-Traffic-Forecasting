@@ -1,0 +1,7 @@
+split,h,n,SMAPE_P0,SMAPE_P1,diff_P1_minus_P0,bias_P0,bias_P1,rule_P1_better_all_h_on_validation,selected_policy
+validation,1,3560,13.99,14.01,0.02,0.81,0.71,False,P0
+validation,6,3560,21.77,22.06,0.29,3.11,2.82,False,P0
+validation,24,3560,20.42,20.57,0.15,0.75,0.67,False,P0
+test,1,2804,22.31,22.34,0.03,2.7,4.92,False,P0
+test,6,2797,28.61,28.06,-0.55,0.27,8.3,False,P0
+test,24,2761,27.37,27.02,-0.34,-1.17,4.57,False,P0

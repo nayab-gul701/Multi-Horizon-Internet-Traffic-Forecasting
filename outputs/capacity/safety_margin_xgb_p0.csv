@@ -1,0 +1,7 @@
+split,h,m_h,n,coverage_pct,coverage_peak_pct,n_peak,median_cap_over_actual,coverage_ge_90
+validation,1,1.363,3560,95.0,91.5,330,1.34,True
+test,1,1.363,2804,86.1,52.6,530,1.36,False
+validation,6,1.58,3560,95.0,89.4,330,1.53,True
+test,6,1.58,2797,86.3,52.8,528,1.52,False
+validation,24,1.561,3560,95.0,87.9,330,1.48,True
+test,24,1.561,2761,86.1,49.5,517,1.49,False
