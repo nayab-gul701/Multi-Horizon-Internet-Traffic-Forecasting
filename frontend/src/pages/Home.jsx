@@ -1,0 +1,46 @@
+﻿import HeroWave from "./HeroWave.jsx";
+import { Link } from "react-router-dom";
+
+const stats = [
+  ["23,902", "hours in the timeline"],
+  ["22.31", "test SMAPE, 1 hour ahead"],
+  ["28.61", "test SMAPE, 6 hours ahead"],
+  ["27.37", "test SMAPE, 24 hours ahead"],
+];
+
+const pages = [
+  ["/data", "\u{1F4CA}", "Data and EDA", "Patterns in the traffic"],
+  ["/preprocessing", "\u{1F9F9}", "Preprocessing", "Gaps, segments and splits"],
+  ["/analysis", "\u{1F4C8}", "Time Series Analysis", "Tests and decomposition"],
+  ["/models", "\u{1F3C6}", "Model Comparison", "Which model did best"],
+  ["/multivariate", "\u{1F500}", "Univariate vs Multivariate", "Do extra features help"],
+  ["/drift", "\u{1F504}", "Drift and Retraining", "How the traffic changes"],
+  ["/capacity", "\u26A1", "Capacity and Peaks", "Planning for busy hours"],
+  ["/forecast", "\u{1F52E}", "Forecast vs Actual", "Predictions hour by hour"],
+];
+
+export default function Home() {
+  return (
+    <div>
+      <div className="hero">
+        <h1>Multi-Horizon Traffic Forecasting</h1>
+        <p>Looking 1, 6 and 24 hours ahead with XGBoost, compared against classical models.</p>
+        <HeroWave /><Link to="/forecast" className="cta">See the forecasts</Link>
+      </div>
+      <div className="stats">
+        {stats.map(([value, label]) => (
+          <div key={label} className="stat"><b>{value}</b><span>{label}</span></div>
+        ))}
+      </div>
+      <div className="tiles">
+        {pages.map(([to, icon, title, text]) => (
+          <Link key={to} to={to} className="tile">
+            <i>{icon}</i><b>{title}</b><span>{text}</span>
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+
