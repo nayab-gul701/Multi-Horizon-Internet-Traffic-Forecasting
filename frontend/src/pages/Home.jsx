@@ -1,11 +1,11 @@
 ﻿import HeroWave from "./HeroWave.jsx";
 import { Link } from "react-router-dom";
 
-const stats = [
-  ["23,902", "hours in the timeline"],
-  ["22.31", "test SMAPE, 1 hour ahead"],
-  ["28.61", "test SMAPE, 6 hours ahead"],
-  ["27.37", "test SMAPE, 24 hours ahead"],
+// test SMAPE (%), all segments: [horizon, XGBoost, naive baseline]
+const results = [
+  ["1 hour ahead", 22.31, 29.48],
+  ["6 hours ahead", 28.61, 60.66],
+  ["24 hours ahead", 27.37, 33.18],
 ];
 
 const pages = [
@@ -35,9 +35,21 @@ export default function Home() {
         <p>Looking 1, 6 and 24 hours ahead with XGBoost, compared against classical models.</p>
         <HeroWave /><Link to="/forecast" className="cta">See the forecasts</Link>
       </div>
-      <div className="stats">
-        {stats.map(([value, label]) => (
-          <div key={label} className="stat"><b>{value}</b><span>{label}</span></div>
+      <h2 className="home-heading">XGBoost against the naive baseline</h2>
+      <p className="home-note">Test error (SMAPE), lower is better. Timeline: 23,902 hours.</p>
+      <div className="scores">
+        {results.map(([horizon, xgb, naive]) => (
+          <div key={horizon} className="score">
+            <span>{horizon}</span>
+            <b>{xgb}%</b>
+            {[["XGBoost", xgb], ["Naive", naive]].map(([name, value]) => (
+              <div key={name} className="bar">
+                <small>{name}</small>
+                <i style={{ width: `${(value / 61) * 100}%` }} />
+                <small>{value}</small>
+              </div>
+            ))}
+          </div>
         ))}
       </div>
       <h2 className="home-heading">What we found</h2>
