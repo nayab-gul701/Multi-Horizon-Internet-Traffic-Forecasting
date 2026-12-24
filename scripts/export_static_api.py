@@ -23,7 +23,7 @@ def save(path, params=None):
 
 
 OUT.mkdir(parents=True, exist_ok=True)
-for folder, files in list_exports().items():
+for folder, files in ((k, v) for k, v in list_exports().items() if k != 'institution_comparison'):
     for name in files["json"]:
         if not name.startswith("xgb_"):          # model weights, not used by the dashboard
             save(f"/{folder}/json/{name}")
