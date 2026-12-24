@@ -1,7 +1,8 @@
 ﻿import FutureForecast from './pages/FutureForecast.jsx'
 import Replay from './pages/Replay.jsx'
 import Home from './pages/Home.jsx'
-import { NavLink, Navigate, Route, Routes } from 'react-router-dom'
+import { useEffect } from 'react'
+import { NavLink, Route, Routes, useLocation } from 'react-router-dom'
 import EdaOverview from './pages/EdaOverview.jsx'
 import EdaSuitability from './pages/EdaSuitability.jsx'
 import EdaGaps from './pages/EdaGaps.jsx'
@@ -49,6 +50,10 @@ const PAGES = [
 ]
 
 export default function App() {
+  // start every page at the top
+  const { pathname } = useLocation()
+  useEffect(() => window.scrollTo({ top: 0, behavior: 'instant' }), [pathname])
+
   return (
     <div className="flex min-h-screen">
       <aside className="w-64 shrink-0 border-r border-white/10 bg-white/5 p-4">

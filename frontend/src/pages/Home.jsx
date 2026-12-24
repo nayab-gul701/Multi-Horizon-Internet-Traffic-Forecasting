@@ -17,6 +17,14 @@ const pages = [
   ["/drift", "\u{1F504}", "Drift and Retraining", "How the traffic changes"],
   ["/capacity", "\u26A1", "Capacity and Peaks", "Planning for busy hours"],
   ["/forecast", "\u{1F52E}", "Forecast vs Actual", "Predictions hour by hour"],
+  ["/replay", "\u25B6\uFE0F", "Live Replay", "Watch the forecast play out"],
+];
+
+const findings = [
+  ["/models", "Best model", "Univariate XGBoost had the lowest test SMAPE at 1, 6 and 24 hours."],
+  ["/multivariate", "Extra features", "They did not pass our pre-set rule, so the simpler model stays."],
+  ["/drift", "Retraining", "Refitting every 30 days did not remove the drop seen in early 2026."],
+  ["/capacity", "Capacity planning", "The safety margin fell short of 90% coverage on test data."],
 ];
 
 export default function Home() {
@@ -32,6 +40,15 @@ export default function Home() {
           <div key={label} className="stat"><b>{value}</b><span>{label}</span></div>
         ))}
       </div>
+      <h2 className="home-heading">What we found</h2>
+      <div className="findings">
+        {findings.map(([to, title, text]) => (
+          <Link key={to} to={to} className="finding">
+            <b>{title}</b><span>{text}</span>
+          </Link>
+        ))}
+      </div>
+      <h2 className="home-heading">Explore the project</h2>
       <div className="tiles">
         {pages.map(([to, icon, title, text]) => (
           <Link key={to} to={to} className="tile">

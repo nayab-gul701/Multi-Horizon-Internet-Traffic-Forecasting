@@ -159,3 +159,32 @@ aside nav a[aria-current="page"], main button[class*="border-violet-400"] { back
 .toc a:hover { color: #fff; border-left-color: #8b5cf6; }
 @media (min-width: 1650px) { .toc { display: flex; } main { padding-right: 270px !important; } }
 html { scroll-behavior: smooth; }
+
+/* Live Replay icon */
+aside nav a:nth-child(9)::before { content: "\25B6\FE0F"; }
+
+/* Home: main results */
+.home-heading { margin: 2.25rem 0 0; font-size: 1.4rem; }
+.home-heading + .findings, .home-heading + .tiles { margin-top: 1rem; }
+.findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr)); gap: 1rem; }
+.finding { display: flex; flex-direction: column; gap: 0.35rem; padding: 1.1rem 1.3rem; border-left: 4px solid #22d3ee; border-radius: 6px 16px 16px 6px; background: #182135; }
+.finding:hover { background: #202c46; }
+.finding span { color: #d3daf0; }
+
+/* Phones and small screens */
+@media (max-width: 800px) {
+  html { font-size: 15px; }
+  #root > div { flex-direction: column; }
+  aside { position: sticky; z-index: 30; width: 100%; height: auto; padding: 0.75rem; }
+  aside::after { display: none; }
+  aside > div:first-child { margin-bottom: 0.5rem; font-size: 1.05rem; }
+  aside nav { flex-direction: row; overflow-x: auto; }
+  aside nav a { flex: none; white-space: nowrap; }
+  aside nav a:hover { transform: none; }
+  main { padding: 0.75rem; width: 100%; }
+  main section, main > div:not(:has(section, .hero)) { padding: 1rem; border-radius: 16px; }
+  main table { display: block; overflow-x: auto; }
+  .hero { padding: 2rem 0.75rem; }
+  .hero h1 { font-size: 1.8rem; }
+  .wave svg { height: 130px; }
+}
